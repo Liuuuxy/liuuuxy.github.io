@@ -82,11 +82,29 @@
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
 
-<tr>
+<tr onmouseout="budgetmix_stop()" onmouseover="budgetmix_start()">
   <td style="padding:16px;width:20%;vertical-align:middle">
+    <div class="one" style="height:203px">
+      <div class="two" id='budgetmix_image' style="height:203px"><video  width=100% height=100% muted autoplay loop>
+      <source src="assets/papers/budgetmix.webm" type="video/webm">
+      <source src="assets/papers/budgetmix.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+      </video></div>
+      <img src='assets/papers/budgetmix.jpg' width="160" alt="Unitree G1 rollouts: lifting a tube and placing a banana on a plate">
+    </div>
+    <script type="text/javascript">
+      function budgetmix_start() {
+        document.getElementById('budgetmix_image').style.opacity = "1";
+      }
+
+      function budgetmix_stop() {
+        document.getElementById('budgetmix_image').style.opacity = "0";
+      }
+      budgetmix_stop()
+    </script>
   </td>
   <td style="padding:8px;width:80%;vertical-align:middle">
-    <span class="papertitle">What Should We Collect Next? Budget-Aware Data Mixture Selection for Policy Hill Climbing</span>
+    <span class="papertitle">What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing</span>
     <br>
     <strong>Xinyuan Liu</strong>,
     Ransalu Senanayake
